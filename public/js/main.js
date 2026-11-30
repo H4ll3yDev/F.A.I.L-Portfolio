@@ -149,4 +149,25 @@
       });
     });
   }
+
+  /* ------------------------------------------------------------------------
+   * Currículums: abrir el CV enlazado desde la tarjeta del integrante
+   * ---------------------------------------------------------------------- */
+  const openLinkedCv = () => {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+
+    const target = document.getElementById(id);
+
+    if (target && target.tagName === "DETAILS") {
+      target.open = true;
+      target.scrollIntoView({
+        block: "start",
+        behavior: reduceMotion ? "auto" : "smooth"
+      });
+    }
+  };
+
+  window.addEventListener("hashchange", openLinkedCv);
+  openLinkedCv();
 })();

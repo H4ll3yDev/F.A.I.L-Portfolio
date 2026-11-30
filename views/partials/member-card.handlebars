@@ -21,7 +21,7 @@
     <ul class="member-card__links">
       {{#each member.links}}
         <li>
-          <a href="{{href}}" target="_blank" rel="noopener noreferrer">{{label}} <span aria-hidden="true">↗</span></a>
+          <a href="{{href}}"{{#if external}} target="_blank" rel="noopener noreferrer"{{/if}}>{{label}} <span aria-hidden="true">↗</span></a>
         </li>
       {{/each}}
     </ul>
@@ -30,4 +30,8 @@
       <p class="member-card__pending">Perfil pendiente de enlace</p>
     {{/unless}}
   {{/if}}
+
+  {{#unless compact}}
+    <a class="member-card__cv-link" href="#cv-{{member.slug}}">Ver CV completo <span aria-hidden="true">↓</span></a>
+  {{/unless}}
 </article>

@@ -5,20 +5,79 @@
  * GitHub, en la página de proyectos). Cambia nombres, bios, enlaces y
  * proyectos por los datos reales del equipo.
  *
- * Los cuatro integrantes que aparecen aquí son contenido de ejemplo para que
- * el diseño se vea completo desde el primer arranque.
+ * Los integrantes se cargan desde data/cvs.json, que guarda sus currículums
+ * completos. Cambia nombres, bios, enlaces y proyectos por los datos reales del
+ * equipo.
  */
+const cvs = require("./cvs.json");
+
 const site = {
   name: "F.A.I.L",
-  tagline: "Colectivo de desarrollo web",
+  tagline: "Colectivo de desarrollo web y creatividad digital",
   description:
-    "Cuatro mentes, un objetivo: diseñar y construir webs rápidas, accesibles y con personalidad. Sin plantillas de serie y sin ruido.",
+    "Tres mentes, un objetivo: diseñar y construir webs rápidas, accesibles y con personalidad. Sin plantillas de serie y sin ruido.",
   email: "hola@fail.dev",
   location: "Madrid · Trabajo en remoto",
   availability: "Disponibles para nuevos proyectos",
   responseTime: "24–48 h laborables",
   github: "https://github.com/H4ll3yDev",
   githubUser: "H4ll3yDev",
+  images: {
+    logoMain: {
+      src: "/F.A.I.L/optimized/logo-main.jpg",
+      alt: "Logotipo principal de F.A.I.L",
+      width: 1200,
+      height: 600
+    },
+    logoAlt: {
+      src: "/F.A.I.L/optimized/logo-alt.jpg",
+      alt: "Variante del logotipo de F.A.I.L",
+      width: 1000,
+      height: 500
+    },
+    logoFail: {
+      src: "/F.A.I.L/optimized/logo-fail.jpg",
+      alt: "Logotipo alternativo de F.A.I.L",
+      width: 1000,
+      height: 500
+    },
+    logoNeon: {
+      src: "/F.A.I.L/optimized/logo-neon.png",
+      alt: "Logotipo neón de F.A.I.L",
+      width: 508,
+      height: 449
+    },
+    robotNeon: {
+      src: "/F.A.I.L/optimized/robot-neon.png",
+      alt: "Robot de F.A.I.L en versión neón",
+      width: 612,
+      height: 615
+    },
+    chibi: {
+      src: "/F.A.I.L/optimized/mascot-chibi.png",
+      alt: "Pegatina chibi del robot F.A.I.L",
+      width: 479,
+      height: 640
+    },
+    pilot: {
+      src: "/F.A.I.L/optimized/mascot-pilot.png",
+      alt: "Robot F.A.I.L pilotando un avión azul",
+      width: 775,
+      height: 636
+    },
+    characterSheet: {
+      src: "/F.A.I.L/optimized/character-sheet.jpg",
+      alt: "Ficha de personaje del robot F.A.I.L",
+      width: 1000,
+      height: 500
+    },
+    poseSheet: {
+      src: "/F.A.I.L/optimized/pose-sheet.jpg",
+      alt: "Hoja de poses del robot F.A.I.L",
+      width: 1000,
+      height: 667
+    }
+  },
   nav: [
     { id: "home", label: "Inicio", href: "/" },
     { id: "team", label: "Integrantes", href: "/integrantes" },
@@ -30,7 +89,7 @@ const site = {
     { label: "Email", href: "mailto:hola@fail.dev" }
   ],
   stats: [
-    { value: "04", label: "Integrantes" },
+    { value: "03", label: "Integrantes" },
     { value: "06", label: "Proyectos publicados" },
     { value: "03", label: "Disciplinas" },
     { value: "01", label: "Objetivo común" }
@@ -78,44 +137,7 @@ const site = {
         "Cada espacio, color y movimiento tiene una razón. Si no aporta, fuera."
     }
   ],
-  members: [
-    {
-      name: "Jarod Mena",
-      role: "Full-stack developer",
-      initials: "JM",
-      tone: "lime",
-      bio: "Disfruta igual diseñando una API que puliendo una animación. Si hay un bug, hay una historia que contar.",
-      skills: ["Node.js", "Express", "Handlebars", "APIs"],
-      links: [{ label: "GitHub", href: "https://github.com/H4ll3yDev" }]
-    },
-    {
-      name: "Lucía Ferrer",
-      role: "Diseño & frontend",
-      initials: "LF",
-      tone: "orange",
-      bio: "Le obsesionan los detalles que casi no se ven: espaciados, estados de foco y esa sensación de que todo funciona.",
-      skills: ["HTML", "CSS", "JavaScript", "UI/UX"],
-      links: []
-    },
-    {
-      name: "Mateo Ruiz",
-      role: "Backend & datos",
-      initials: "MR",
-      tone: "violet",
-      bio: "Construye la parte invisible del producto: modelos de datos, validaciones y APIs que no fallan cuando las miras de cerca.",
-      skills: ["Node.js", "REST", "MongoDB", "Testing"],
-      links: []
-    },
-    {
-      name: "Sofía Vidal",
-      role: "Creative developer",
-      initials: "SV",
-      tone: "blue",
-      bio: "Mezcla código, motion y tipografía para que una web no solo funcione: también se recuerde.",
-      skills: ["Canvas", "SVG", "GSAP", "Accesibilidad"],
-      links: []
-    }
-  ],
+  members: cvs.members,
   projectCategories: ["Todos", "Web", "Software", "Experimentos"],
   projects: [
     {
@@ -129,7 +151,7 @@ const site = {
       tags: ["Node.js", "Express", "Handlebars"],
       url: "https://github.com/H4ll3yDev/F.A.I.L-Portfolio",
       featured: true,
-      theme: "lime",
+      theme: "cyan",
       glyph: "✦",
       status: "En vivo"
     },
@@ -144,7 +166,7 @@ const site = {
       tags: ["HTML", "CSS", "Responsive"],
       url: "https://github.com/H4ll3yDev/nebriTravel",
       featured: true,
-      theme: "orange",
+      theme: "magenta",
       glyph: "→",
       status: "Publicado"
     },
@@ -189,7 +211,7 @@ const site = {
       tags: ["Java", "POO", "Game design"],
       url: "https://github.com/H4ll3yDev/RPG-Xmen",
       featured: false,
-      theme: "red",
+      theme: "indigo",
       glyph: "⚡",
       status: "Publicado"
     },
@@ -204,7 +226,7 @@ const site = {
       tags: ["HTML", "CSS", "Fundamentos"],
       url: "https://github.com/H4ll3yDev/Proyectos-HTML",
       featured: false,
-      theme: "sand",
+      theme: "ice",
       glyph: "⌘",
       status: "Archivo"
     }
