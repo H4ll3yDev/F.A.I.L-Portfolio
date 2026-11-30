@@ -1,0 +1,77 @@
+{{> page-hero
+  eyebrow="03 / Portafolio"
+  title="Proyectos con <em>pulso</em>."
+  lead="Webs, software y experimentos. Algunos nacieron como ejercicio, otros como encargo; todos nos enseñaron algo."
+}}
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="filter-bar" data-filter-bar>
+      <div class="filter-bar__buttons" role="group" aria-label="Filtrar proyectos por categoría">
+        {{#each categories}}
+          <button
+            class="filter"
+            type="button"
+            data-filter="{{this}}"
+            aria-pressed="{{eq this 'Todos'}}"
+          >{{this}}</button>
+        {{/each}}
+      </div>
+      <p class="filter-bar__count"><span data-project-count>{{projects.length}}</span> proyectos</p>
+    </div>
+
+    <div class="projects-grid" data-project-grid>
+      {{#each projects}}
+        {{> project-card project=this}}
+      {{/each}}
+    </div>
+
+    <p class="empty-state" data-empty-state hidden>No hay proyectos en esta categoría. Prueba con otra.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-reveal>04 / En directo</p>
+        <h2 class="section__title" data-reveal>Últimos <em>repositorios</em>.</h2>
+      </div>
+      <p class="section__intro" data-reveal>
+        Esta sección se genera con la API de GitHub en tiempo real. Si la API no responde, el resto del sitio sigue funcionando.
+      </p>
+    </div>
+
+    {{#if github.ok}}
+      <div class="repo-grid">
+        {{#each github.repos}}
+          <article class="repo-card" data-reveal>
+            <div class="repo-card__head">
+              <span class="repo-card__lang">
+                <span class="status-dot" aria-hidden="true"></span>
+                {{#if language}}{{language}}{{else}}Repositorio{{/if}}
+              </span>
+              <span>{{updated}}</span>
+            </div>
+            <h3><a href="{{url}}" target="_blank" rel="noopener noreferrer">{{name}} <span aria-hidden="true">↗</span></a></h3>
+            <p>{{#if description}}{{description}}{{else}}Sin descripción todavía.{{/if}}</p>
+            <div class="repo-card__meta">
+              <span>★ {{stars}}</span>
+              {{#if topics}}
+                <span>{{#each topics}}#{{this}} {{/each}}</span>
+              {{else}}
+                <span>#github</span>
+              {{/if}}
+            </div>
+          </article>
+        {{/each}}
+      </div>
+    {{else}}
+      <div class="notice" role="status" data-reveal>
+        No se pudo cargar GitHub en este momento. Los proyectos locales siguen disponibles arriba.
+      </div>
+    {{/if}}
+  </div>
+</section>
+
+{{> cta}}
