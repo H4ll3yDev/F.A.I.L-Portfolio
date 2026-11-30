@@ -16,13 +16,25 @@
       </div>
     </div>
 
-    <aside class="hero__card" data-reveal>
+    <aside class="hero__card hero__card--art" data-reveal>
+      <figure class="hero__art">
+        <img
+          class="hero__art-img"
+          src="{{site.images.pilot.src}}"
+          alt="{{site.images.pilot.alt}}"
+          width="{{site.images.pilot.width}}"
+          height="{{site.images.pilot.height}}"
+          fetchpriority="high"
+        >
+        <figcaption class="hero__art-label mono-label">Mascota oficial / F.A.I.L</figcaption>
+      </figure>
+
       <div class="hero__card-top">
         <span class="mono-label">F.A.I.L / {{year}}</span>
         <span class="status-dot" aria-hidden="true"></span>
       </div>
 
-      <p class="hero__card-title">Cuatro cabezas.<br>Un solo estándar.</p>
+      <p class="hero__card-title">Tres cabezas.<br>Un solo estándar.</p>
 
       <ul class="hero__list">
         <li><span>01</span> Diseño sin plantillas</li>
@@ -105,11 +117,58 @@
   </div>
 </section>
 
+<section class="section" id="identidad">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-reveal>02 / Identidad</p>
+        <h2 class="section__title" data-reveal>Un nombre, un robot y <em>muchas poses</em>.</h2>
+      </div>
+      <div class="section__aside" data-reveal>
+        <p class="section__intro">
+          F.A.I.L también tiene cara: un pequeño robot piloto que nos representa. Estas son las piezas que usamos para contar quiénes somos.
+        </p>
+        <a class="link-arrow" href="/integrantes">Conoce al equipo <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="identity-grid">
+      <figure class="art-card art-card--paper" data-reveal>
+        <div class="art-card__media">
+          <img src="{{site.images.logoMain.src}}" alt="{{site.images.logoMain.alt}}" width="{{site.images.logoMain.width}}" height="{{site.images.logoMain.height}}" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span>01</span> Logotipo principal</figcaption>
+      </figure>
+
+      <figure class="art-card art-card--paper" data-reveal>
+        <div class="art-card__media">
+          <img src="{{site.images.characterSheet.src}}" alt="{{site.images.characterSheet.alt}}" width="{{site.images.characterSheet.width}}" height="{{site.images.characterSheet.height}}" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span>02</span> Ficha de personaje</figcaption>
+      </figure>
+
+      <figure class="art-card art-card--paper" data-reveal>
+        <div class="art-card__media">
+          <img src="{{site.images.poseSheet.src}}" alt="{{site.images.poseSheet.alt}}" width="{{site.images.poseSheet.width}}" height="{{site.images.poseSheet.height}}" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span>03</span> Hoja de poses</figcaption>
+      </figure>
+
+      <figure class="art-card art-card--dark" data-reveal>
+        <div class="art-card__media">
+          <img src="{{site.images.robotNeon.src}}" alt="{{site.images.robotNeon.alt}}" width="{{site.images.robotNeon.width}}" height="{{site.images.robotNeon.height}}" loading="lazy" decoding="async">
+        </div>
+        <figcaption><span>04</span> Robot en neón</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <div class="section__head">
       <div>
-        <p class="eyebrow" data-reveal>02 / Trabajo seleccionado</p>
+        <p class="eyebrow" data-reveal>03 / Trabajo seleccionado</p>
         <h2 class="section__title" data-reveal>Cosas que hemos <em>construido</em>.</h2>
       </div>
       <div class="section__aside" data-reveal>
@@ -130,8 +189,8 @@
   <div class="container">
     <div class="section__head">
       <div>
-        <p class="eyebrow" data-reveal>03 / El equipo</p>
-        <h2 class="section__title" data-reveal>Cuatro formas de mirar el <em>mismo problema</em>.</h2>
+        <p class="eyebrow" data-reveal>04 / El equipo</p>
+        <h2 class="section__title" data-reveal>Tres formas de mirar el <em>mismo problema</em>.</h2>
       </div>
       <div class="section__aside" data-reveal>
         <p class="section__intro">Perfiles distintos, una misma obsesión: que lo que hacemos funcione y se sienta bien.</p>

@@ -62,7 +62,7 @@ router.get("/integrantes", (req, res) => {
     "integrantes",
     page(
       "Integrantes",
-      "Conoce al equipo de F.A.I.L: cuatro perfiles que combinan diseño, frontend, backend y creative coding.",
+      "Conoce al equipo de F.A.I.L: tres perfiles que combinan desarrollo full-stack, sistemas y frontend. Consulta sus currículums, formación y experiencia.",
       "team"
     )
   );

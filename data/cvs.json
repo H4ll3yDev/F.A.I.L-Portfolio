@@ -1,0 +1,312 @@
+{
+  "source": "Currículums de los integrantes de F.A.I.L",
+  "updatedAt": "2026-11-30",
+  "members": [
+    {
+      "slug": "jarod-mena",
+      "name": "Jarod Mena",
+      "fullName": "Harley Jarod Mena Tutivén",
+      "role": "Desarrollo full-stack",
+      "initials": "JM",
+      "tone": "violet",
+      "bio": "Estudiante de DAW y DAM con base en desarrollo web, bases de datos y sistemas. Le gusta entender cómo funciona todo, desde la interfaz hasta el servidor.",
+      "location": "Madrid, España",
+      "availability": "Disponibilidad inmediata",
+      "email": "jarod.menatutiven@gmail.com",
+      "phone": "+34 651 38 78 03",
+      "phoneHref": "+34651387803",
+      "cvPdf": "/cvs/jarod-mena.pdf",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/H4ll3yDev",
+          "external": true
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/jarodmena",
+          "external": true
+        },
+        {
+          "label": "Email",
+          "href": "mailto:jarod.menatutiven@gmail.com",
+          "external": false
+        }
+      ],
+      "skills": ["HTML", "CSS", "JavaScript", "Java", "SQL", "MongoDB"],
+      "profile": "Estudiante de Desarrollo de Aplicaciones Web y Multiplataforma. Se define como una persona responsable, trabajadora y curiosa, en constante aprendizaje. Ha desarrollado habilidades de atención al cliente, control de stock y caja, eficacia y eficiencia en el trabajo. Busca seguir creciendo dentro del entorno laboral y continuar aprendiendo.",
+      "experience": [
+        {
+          "role": "Conductor de Uber",
+          "company": "Grupo Auro",
+          "period": "Julio 2026 — Octubre 2026",
+          "bullets": [
+            "Atención al cliente y realización de servicios VTC durante 18 horas semanales.",
+            "Conducción segura y responsable.",
+            "Mantenimiento y cuidado básico del vehículo."
+          ]
+        },
+        {
+          "role": "Dependiente de tienda",
+          "company": "Primark Islazul",
+          "period": "Octubre 2025 — Enero 2026",
+          "bullets": [
+            "Atención al cliente.",
+            "Cobro en caja.",
+            "Asistencia en probadores.",
+            "Control de tienda."
+          ]
+        },
+        {
+          "role": "Monitor de bolera",
+          "company": "Sould Park Bowling",
+          "period": "Octubre 2024 — Septiembre 2025",
+          "bullets": [
+            "Atención al cliente.",
+            "Reparación de los recreativos.",
+            "Control de caja."
+          ]
+        },
+        {
+          "role": "Ayudante de cocina",
+          "company": "Foster HollyWood Sambil",
+          "period": "Diciembre 2022 — Agosto 2024",
+          "bullets": [
+            "Apertura y montaje.",
+            "Control del albarán y fechas de vencimiento.",
+            "Manipulación de alimentos y limpieza."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "title": "Grado Superior en Desarrollo de Aplicaciones Web y Multiplataforma",
+          "school": "Instituto Nebrija",
+          "period": "Actualmente"
+        },
+        {
+          "title": "Bachillerato en Ciencias de la Salud y la Naturaleza",
+          "school": "I.E.S. Mariano José de Larra",
+          "period": "Septiembre 2020 — Julio 2024"
+        }
+      ],
+      "skillGroups": [
+        {
+          "label": "Desarrollo",
+          "items": ["HTML", "CSS", "JavaScript", "Java", "Python"]
+        },
+        {
+          "label": "Bases de datos",
+          "items": ["SQL", "MongoDB"]
+        },
+        {
+          "label": "Cloud y sistemas",
+          "items": ["Azure", "VirtualBox", "Linux (Ubuntu, Zorin)", "Cisco Packet Tracer"]
+        }
+      ],
+      "languages": [
+        {
+          "name": "Inglés",
+          "level": "B2"
+        },
+        {
+          "name": "Español",
+          "level": "Nativo"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Páginas web con HTML y CSS",
+          "description": "Desarrollo de varias páginas web mediante HTML y CSS."
+        },
+        {
+          "title": "Aventura interactiva en Java",
+          "description": "Producción y desarrollo de una aventura interactiva mediante la terminal de Java."
+        },
+        {
+          "title": "Máquinas virtuales en Azure y VirtualBox",
+          "description": "Creación de tres máquinas virtuales funcionales mediante Azure y VirtualBox."
+        },
+        {
+          "title": "Base de datos SQL",
+          "description": "Creación de una base de datos y consultas de tablas mediante SQL."
+        }
+      ],
+      "additional": [
+        "Carné de conducir",
+        "Vehículo propio",
+        "Licencia de conducir VTC",
+        "Disponibilidad inmediata"
+      ]
+    },
+    {
+      "slug": "gonzalo-corredor",
+      "name": "Gonzalo Corredor",
+      "fullName": "Gonzalo Corredor Velasco",
+      "role": "Desarrollo web & sistemas",
+      "initials": "GC",
+      "tone": "blue",
+      "bio": "Estudiante de DAW con formación en Sistemas Microinformáticos y Redes. Disfruta montando equipos, resolviendo incidencias y construyendo interfaces y APIs.",
+      "location": "Madrid, España",
+      "availability": "Disponibilidad inmediata",
+      "email": "gonzalocorredorvelasco@gmail.com",
+      "phone": "+34 611 41 84 10",
+      "phoneHref": "+34611418410",
+      "cvPdf": "/cvs/gonzalo-corredor.pdf",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/gonzalocorredor",
+          "external": true
+        },
+        {
+          "label": "Email",
+          "href": "mailto:gonzalocorredorvelasco@gmail.com",
+          "external": false
+        }
+      ],
+      "skills": ["HTML", "CSS", "JavaScript", "Java", "Linux", "Redes"],
+      "profile": "Estudiante de segundo curso de Desarrollo de Aplicaciones Web con formación previa en Sistemas. Tiene una vocación marcada por el montaje y desmontaje de equipos, el arreglo y la sustitución de piezas de hardware. Además, domina la creación de páginas web con HTML, CSS y JavaScript para el frontend, y Java para el backend. Su objetivo es incorporarse a una empresa donde pueda aplicar su perfil mixto y desarrollar su carrera profesional.",
+      "experience": [
+        {
+          "role": "Técnico de redes",
+          "company": "Universidad Rey Juan Carlos",
+          "period": "2025",
+          "bullets": [
+            "Resolución de incidencias.",
+            "Clonado de discos.",
+            "Atención al cliente.",
+            "Documentación con Office 365."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "title": "Ciclo Superior en Desarrollo de Aplicaciones Web",
+          "school": "Instituto Nebrija de Formación Profesional",
+          "period": "2025 — Actualidad"
+        },
+        {
+          "title": "Técnico en Sistemas Microinformáticos y Redes",
+          "school": "FP Euroformac",
+          "period": "2023 — 2025"
+        }
+      ],
+      "skillGroups": [
+        {
+          "label": "Desarrollo",
+          "items": ["HTML", "CSS", "JavaScript", "Java"]
+        },
+        {
+          "label": "Sistemas y redes",
+          "items": ["Ubuntu", "VirtualBox", "Cisco Packet Tracer", "PowerShell", "CMD", "Clonezilla"]
+        },
+        {
+          "label": "Herramientas",
+          "items": ["Visual Studio Code", "Microsoft Office 365"]
+        }
+      ],
+      "languages": [
+        {
+          "name": "Inglés",
+          "level": "Competencia oral y escrita"
+        },
+        {
+          "name": "Español",
+          "level": "Nativo"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Proyecto académico DAW",
+          "description": "Desarrollo de aplicaciones web en entorno cliente y servidor, gestión de bases de datos, creación de interfaces y buenas prácticas de seguridad, accesibilidad y usabilidad.",
+          "period": "2026"
+        }
+      ],
+      "additional": [
+        "Formación previa en Sistemas Microinformáticos y Redes",
+        "Perfil mixto: hardware, redes y desarrollo web"
+      ]
+    },
+    {
+      "slug": "marcos-torregrosa",
+      "name": "Marcos Torregrosa",
+      "fullName": "Marcos Torregrosa Martínez",
+      "role": "Desarrollo frontend",
+      "initials": "MT",
+      "tone": "magenta",
+      "bio": "Estudiante de DAW interesado en el frontend. Aporta trabajo en equipo, comunicación y organización para convertir ideas en interfaces claras.",
+      "location": "Madrid, España",
+      "availability": "Disponibilidad inmediata",
+      "email": "marcos@agost.com",
+      "phone": "+34 611 179 541",
+      "phoneHref": "+34611179541",
+      "cvPdf": "/cvs/marcos-torregrosa.pdf",
+      "links": [
+        {
+          "label": "Email",
+          "href": "mailto:marcos@agost.com",
+          "external": false
+        }
+      ],
+      "skills": ["HTML", "CSS", "JavaScript", "React", "Node", "Java"],
+      "profile": "Estudiante de segundo curso de Desarrollo de Aplicaciones Web especialmente interesado en todo lo que compone el frontend de una página web. Aporta trabajo en equipo y buena comunicación, además de capacidad de organización y claridad en la creación de las páginas web.",
+      "experience": [
+        {
+          "role": "Entrenador",
+          "company": "CDHockeyLMUsoz",
+          "period": "2022 — Actualidad",
+          "bullets": [
+            "Entrenamiento de equipos de niños de entre 8 y 13 años en el club en el que juega.",
+            "Planificación de sesiones y trabajo en equipo."
+          ]
+        },
+        {
+          "role": "Profesor de extraescolar de hockey",
+          "company": "Federación Madrileña de Hockey",
+          "period": "2025 — Actualidad",
+          "bullets": [
+            "Imparte hockey como actividad extraescolar en el Colegio Monte de El Pardo."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "title": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)",
+          "school": "Instituto Nebrija FP",
+          "period": "2024 — Actualidad"
+        },
+        {
+          "title": "Bachillerato Tecnológico",
+          "school": "Colegio San Ramón y San Antonio",
+          "period": "2021 — 2023"
+        }
+      ],
+      "skillGroups": [
+        {
+          "label": "Frontend",
+          "items": ["HTML", "CSS", "JavaScript", "React"]
+        },
+        {
+          "label": "Backend",
+          "items": ["Node", "Java"]
+        }
+      ],
+      "languages": [
+        {
+          "name": "Inglés",
+          "level": "B2"
+        },
+        {
+          "name": "Español",
+          "level": "Nativo"
+        }
+      ],
+      "projects": [],
+      "additional": [
+        "Interés especial por el desarrollo frontend",
+        "Experiencia como entrenador y profesor de hockey"
+      ]
+    }
+  ]
+}
