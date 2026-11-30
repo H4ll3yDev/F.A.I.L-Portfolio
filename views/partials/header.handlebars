@@ -1,0 +1,37 @@
+<header class="site-header" data-header>
+  <div class="container header__inner">
+    <a class="brand" href="/" aria-label="{{site.name}}, ir al inicio">
+      <span class="brand__mark" aria-hidden="true">F</span>
+      <span class="brand__word">F.A.I.L<span class="brand__dot">.</span></span>
+    </a>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      data-nav-toggle
+    >
+      <span class="nav-toggle__lines" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </span>
+      <span class="sr-only">Abrir menú</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal" data-nav>
+      <ul class="site-nav__list">
+        {{#each site.nav}}
+          <li>
+            <a
+              class="site-nav__link{{#if (eq id ../active)}} is-active{{/if}}"
+              href="{{href}}"
+              {{#if (eq id ../active)}}aria-current="page"{{/if}}
+            >{{label}}</a>
+          </li>
+        {{/each}}
+      </ul>
+      <a class="button button--small nav-cta" href="/contacto">Hablemos <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>

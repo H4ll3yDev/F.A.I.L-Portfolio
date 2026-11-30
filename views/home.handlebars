@@ -1,10 +1,150 @@
-<h2>Home</h2>
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow" data-reveal>
+        <span class="status-dot" aria-hidden="true"></span>
+        {{site.availability}}
+      </p>
 
-<p>
-    En un lugar de la mancha, de uyo nombre no quiero acordarme, no ha mucho tiempo..
+      <h1 class="hero__title" data-reveal>Código con<br><em>carácter</em>.</h1>
 
-</p>
+      <p class="hero__lead" data-reveal>{{site.description}}</p>
 
-<div>
-    <a href="clientes.html">Clientes</a>
+      <div class="hero__actions" data-reveal>
+        <a class="button" href="/proyectos">Ver proyectos <span aria-hidden="true">↗</span></a>
+        <a class="button button--ghost" href="/contacto">Trabajemos juntos</a>
+      </div>
+    </div>
+
+    <aside class="hero__card" data-reveal>
+      <div class="hero__card-top">
+        <span class="mono-label">F.A.I.L / {{year}}</span>
+        <span class="status-dot" aria-hidden="true"></span>
+      </div>
+
+      <p class="hero__card-title">Cuatro cabezas.<br>Un solo estándar.</p>
+
+      <ul class="hero__list">
+        <li><span>01</span> Diseño sin plantillas</li>
+        <li><span>02</span> Código mantenible</li>
+        <li><span>03</span> Experiencias rápidas</li>
+      </ul>
+
+      <div class="hero__card-footer">
+        <span>{{site.location}}</span>
+        <a href="#servicios" class="hero__arrow" aria-label="Bajar a servicios">↓</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <div class="marquee__group">
+      <span>Diseño web</span><span>✦</span>
+      <span>Desarrollo</span><span>✦</span>
+      <span>Express</span><span>✦</span>
+      <span>Handlebars</span><span>✦</span>
+      <span>UI/UX</span><span>✦</span>
+      <span>APIs</span><span>✦</span>
+      <span>Accesibilidad</span><span>✦</span>
+      <span>Creative coding</span><span>✦</span>
+    </div>
+    <div class="marquee__group">
+      <span>Diseño web</span><span>✦</span>
+      <span>Desarrollo</span><span>✦</span>
+      <span>Express</span><span>✦</span>
+      <span>Handlebars</span><span>✦</span>
+      <span>UI/UX</span><span>✦</span>
+      <span>APIs</span><span>✦</span>
+      <span>Accesibilidad</span><span>✦</span>
+      <span>Creative coding</span><span>✦</span>
+    </div>
+  </div>
 </div>
+
+<section class="stats-section" aria-label="Datos del colectivo">
+  <div class="container">
+    <div class="stats">
+      {{#each site.stats}}
+        <div class="stat" data-reveal>
+          <span class="stat__value">{{value}}</span>
+          <span class="stat__label">{{label}}</span>
+        </div>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-reveal>01 / Lo que hacemos</p>
+        <h2 class="section__title" data-reveal>De la idea al <em>deploy</em>.</h2>
+      </div>
+      <p class="section__intro" data-reveal>
+        No separamos diseño de desarrollo: pensamos el producto completo, desde la primera pregunta hasta el último detalle de la interfaz.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      {{#each site.services}}
+        <article class="service-card" data-reveal>
+          <span class="service-card__number">{{number}}</span>
+          <h3>{{title}}</h3>
+          <p>{{description}}</p>
+          <ul class="tag-list">
+            {{#each tags}}
+              <li>{{this}}</li>
+            {{/each}}
+          </ul>
+        </article>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-reveal>02 / Trabajo seleccionado</p>
+        <h2 class="section__title" data-reveal>Cosas que hemos <em>construido</em>.</h2>
+      </div>
+      <div class="section__aside" data-reveal>
+        <p class="section__intro">Una muestra de proyectos web, software y experimentos. Cada uno con su propia personalidad.</p>
+        <a class="link-arrow" href="/proyectos">Ver todos los proyectos <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="projects-grid projects-grid--home">
+      {{#each homeProjects}}
+        {{> project-card project=this}}
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-reveal>03 / El equipo</p>
+        <h2 class="section__title" data-reveal>Cuatro formas de mirar el <em>mismo problema</em>.</h2>
+      </div>
+      <div class="section__aside" data-reveal>
+        <p class="section__intro">Perfiles distintos, una misma obsesión: que lo que hacemos funcione y se sienta bien.</p>
+        <a class="link-arrow" href="/integrantes">Conoce al equipo <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="team-grid team-grid--preview">
+      {{#each site.members}}
+        {{> member-card member=this compact=true}}
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+{{> cta}}

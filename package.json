@@ -1,14 +1,19 @@
 {
   "name": "F.A.I.L-Portfolio",
   "version": "1.0.0",
-  "description": "Portfolio grupal",
+  "description": "Portfolio grupal del colectivo F.A.I.L",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --check index.js && node --check routes/main.js && node --check services/github.js && node --check services/messages.js && node --check data/portfolio.js"
   },
   "keywords": [],
   "author": "Harley",
   "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",

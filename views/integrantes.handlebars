@@ -1,0 +1,41 @@
+{{> page-hero
+  eyebrow="02 / Quiénes somos"
+  title="Cuatro formas de mirar el <em>mismo problema</em>."
+  lead="Somos un colectivo pequeño y multidisciplinar. Trabajamos cerca, discutimos mucho y cuidamos cada entrega como si fuera nuestra."
+}}
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="team-grid">
+      {{#each site.members}}
+        {{> member-card member=this}}
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-reveal>03 / Cómo trabajamos</p>
+        <h2 class="section__title" data-reveal>Menos ruido, más <em>criterio</em>.</h2>
+      </div>
+      <p class="section__intro" data-reveal>
+        Estas tres ideas resumen bastante bien nuestra forma de trabajar. No son un manifiesto, son una costumbre.
+      </p>
+    </div>
+
+    <div class="values-grid">
+      {{#each site.values}}
+        <article class="value-card" data-reveal>
+          <span class="value-card__number">{{number}}</span>
+          <h3>{{title}}</h3>
+          <p>{{description}}</p>
+        </article>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+{{> cta}}
