@@ -1,209 +1,54 @@
-<section class="hero">
-  <div class="container hero__inner">
-    <div class="hero__copy">
-      <p class="eyebrow" data-reveal>
-        <span class="status-dot" aria-hidden="true"></span>
-        {{site.availability}}
-      </p>
-
-      <h1 class="hero__title" data-reveal>Código con<br><em>carácter</em>.</h1>
-
-      <p class="hero__lead" data-reveal>{{site.description}}</p>
-
-      <div class="hero__actions" data-reveal>
-        <a class="button" href="/proyectos">Ver proyectos <span aria-hidden="true">↗</span></a>
-        <a class="button button--ghost" href="/contacto">Trabajemos juntos</a>
-      </div>
+<div class="container px-4 px-lg-5">
+    <!-- Heading Row-->
+    <div class="row gx-4 gx-lg-5 align-items-center my-5">
+        <div class="col-lg-7">
+            <img class="img-fluid rounded mb-4 mb-lg-0" src="/img/logo-alt.jpg" alt="Robot de F.A.I.L pilotando un avión azul" />
+        </div>
+        <div class="col-lg-5">
+            <p class="text-uppercase small fw-bold text-primary mb-2">Colectivo de desarrollo web</p>
+            <h1 class="display-4 fw-bolder">F.A.I.L</h1>
+            <p class="lead">{{site.tagline}}</p>
+            <p>{{site.description}}</p>
+            <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-primary" href="/about">Conócenos</a>
+                <a class="btn btn-outline-dark" href="/about#curriculums">Ver currículums</a>
+            </div>
+        </div>
     </div>
 
-    <aside class="hero__card hero__card--art" data-reveal>
-      <figure class="hero__art">
-        <img
-          class="hero__art-img"
-          src="{{site.images.pilot.src}}"
-          alt="{{site.images.pilot.alt}}"
-          width="{{site.images.pilot.width}}"
-          height="{{site.images.pilot.height}}"
-          fetchpriority="high"
-        >
-        <figcaption class="hero__art-label mono-label">Mascota oficial / F.A.I.L</figcaption>
-      </figure>
-
-      <div class="hero__card-top">
-        <span class="mono-label">F.A.I.L / {{year}}</span>
-        <span class="status-dot" aria-hidden="true"></span>
-      </div>
-
-      <p class="hero__card-title">Tres cabezas.<br>Un solo estándar.</p>
-
-      <ul class="hero__list">
-        <li><span>01</span> Diseño sin plantillas</li>
-        <li><span>02</span> Código mantenible</li>
-        <li><span>03</span> Experiencias rápidas</li>
-      </ul>
-
-      <div class="hero__card-footer">
-        <span>{{site.location}}</span>
-        <a href="#servicios" class="hero__arrow" aria-label="Bajar a servicios">↓</a>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <div class="marquee__group">
-      <span>Diseño web</span><span>✦</span>
-      <span>Desarrollo</span><span>✦</span>
-      <span>Express</span><span>✦</span>
-      <span>Handlebars</span><span>✦</span>
-      <span>UI/UX</span><span>✦</span>
-      <span>APIs</span><span>✦</span>
-      <span>Accesibilidad</span><span>✦</span>
-      <span>Creative coding</span><span>✦</span>
+    <!-- Call to Action-->
+    <div class="card text-white bg-secondary my-5 py-4 text-center">
+        <div class="card-body">
+            <p class="text-white m-0">Tres integrantes, tres perfiles y un mismo objetivo: aprender construyendo webs sencillas, rápidas y cuidadas.</p>
+        </div>
     </div>
-    <div class="marquee__group">
-      <span>Diseño web</span><span>✦</span>
-      <span>Desarrollo</span><span>✦</span>
-      <span>Express</span><span>✦</span>
-      <span>Handlebars</span><span>✦</span>
-      <span>UI/UX</span><span>✦</span>
-      <span>APIs</span><span>✦</span>
-      <span>Accesibilidad</span><span>✦</span>
-      <span>Creative coding</span><span>✦</span>
+
+    <!-- Content Row-->
+    <div class="row gx-4 gx-lg-5" id="integrantes">
+        {{#each site.members}}
+        <div class="col-md-4 mb-5">
+            <div class="card h-100">
+                <div class="card-body">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bolder" style="width: 56px; height: 56px;">{{initials}}</div>
+                        <div>
+                            <h2 class="card-title h4 mb-0">{{name}}</h2>
+                            <p class="text-muted small mb-0">{{role}}</p>
+                        </div>
+                    </div>
+                    <p class="card-text">{{bio}}</p>
+                    <div class="d-flex flex-wrap gap-1">
+                        {{#each skills}}
+                        <span class="badge text-bg-light border">{{this}}</span>
+                        {{/each}}
+                    </div>
+                </div>
+                <div class="card-footer d-flex justify-content-between align-items-center">
+                    <a class="btn btn-primary btn-sm" href="/about#{{slug}}">Ver perfil</a>
+                    <a class="small" href="{{cvPdf}}" target="_blank" rel="noopener">CV (PDF)</a>
+                </div>
+            </div>
+        </div>
+        {{/each}}
     </div>
-  </div>
 </div>
-
-<section class="stats-section" aria-label="Datos del colectivo">
-  <div class="container">
-    <div class="stats">
-      {{#each site.stats}}
-        <div class="stat" data-reveal>
-          <span class="stat__value">{{value}}</span>
-          <span class="stat__label">{{label}}</span>
-        </div>
-      {{/each}}
-    </div>
-  </div>
-</section>
-
-<section class="section" id="servicios">
-  <div class="container">
-    <div class="section__head">
-      <div>
-        <p class="eyebrow" data-reveal>01 / Lo que hacemos</p>
-        <h2 class="section__title" data-reveal>De la idea al <em>deploy</em>.</h2>
-      </div>
-      <p class="section__intro" data-reveal>
-        No separamos diseño de desarrollo: pensamos el producto completo, desde la primera pregunta hasta el último detalle de la interfaz.
-      </p>
-    </div>
-
-    <div class="services-grid">
-      {{#each site.services}}
-        <article class="service-card" data-reveal>
-          <span class="service-card__number">{{number}}</span>
-          <h3>{{title}}</h3>
-          <p>{{description}}</p>
-          <ul class="tag-list">
-            {{#each tags}}
-              <li>{{this}}</li>
-            {{/each}}
-          </ul>
-        </article>
-      {{/each}}
-    </div>
-  </div>
-</section>
-
-<section class="section" id="identidad">
-  <div class="container">
-    <div class="section__head">
-      <div>
-        <p class="eyebrow" data-reveal>02 / Identidad</p>
-        <h2 class="section__title" data-reveal>Un nombre, un robot y <em>muchas poses</em>.</h2>
-      </div>
-      <div class="section__aside" data-reveal>
-        <p class="section__intro">
-          F.A.I.L también tiene cara: un pequeño robot piloto que nos representa. Estas son las piezas que usamos para contar quiénes somos.
-        </p>
-        <a class="link-arrow" href="/integrantes">Conoce al equipo <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <div class="identity-grid">
-      <figure class="art-card art-card--paper" data-reveal>
-        <div class="art-card__media">
-          <img src="{{site.images.logoMain.src}}" alt="{{site.images.logoMain.alt}}" width="{{site.images.logoMain.width}}" height="{{site.images.logoMain.height}}" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span>01</span> Logotipo principal</figcaption>
-      </figure>
-
-      <figure class="art-card art-card--paper" data-reveal>
-        <div class="art-card__media">
-          <img src="{{site.images.characterSheet.src}}" alt="{{site.images.characterSheet.alt}}" width="{{site.images.characterSheet.width}}" height="{{site.images.characterSheet.height}}" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span>02</span> Ficha de personaje</figcaption>
-      </figure>
-
-      <figure class="art-card art-card--paper" data-reveal>
-        <div class="art-card__media">
-          <img src="{{site.images.poseSheet.src}}" alt="{{site.images.poseSheet.alt}}" width="{{site.images.poseSheet.width}}" height="{{site.images.poseSheet.height}}" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span>03</span> Hoja de poses</figcaption>
-      </figure>
-
-      <figure class="art-card art-card--dark" data-reveal>
-        <div class="art-card__media">
-          <img src="{{site.images.robotNeon.src}}" alt="{{site.images.robotNeon.alt}}" width="{{site.images.robotNeon.width}}" height="{{site.images.robotNeon.height}}" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span>04</span> Robot en neón</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section__head">
-      <div>
-        <p class="eyebrow" data-reveal>03 / Trabajo seleccionado</p>
-        <h2 class="section__title" data-reveal>Cosas que hemos <em>construido</em>.</h2>
-      </div>
-      <div class="section__aside" data-reveal>
-        <p class="section__intro">Una muestra de proyectos web, software y experimentos. Cada uno con su propia personalidad.</p>
-        <a class="link-arrow" href="/proyectos">Ver todos los proyectos <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <div class="projects-grid projects-grid--home">
-      {{#each homeProjects}}
-        {{> project-card project=this}}
-      {{/each}}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section__head">
-      <div>
-        <p class="eyebrow" data-reveal>04 / El equipo</p>
-        <h2 class="section__title" data-reveal>Tres formas de mirar el <em>mismo problema</em>.</h2>
-      </div>
-      <div class="section__aside" data-reveal>
-        <p class="section__intro">Perfiles distintos, una misma obsesión: que lo que hacemos funcione y se sienta bien.</p>
-        <a class="link-arrow" href="/integrantes">Conoce al equipo <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <div class="team-grid team-grid--preview">
-      {{#each site.members}}
-        {{> member-card member=this compact=true}}
-      {{/each}}
-    </div>
-  </div>
-</section>
-
-{{> cta}}
