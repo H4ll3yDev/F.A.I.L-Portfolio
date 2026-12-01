@@ -16,82 +16,43 @@ const site = {
   tagline: "Colectivo de desarrollo web y creatividad digital",
   description:
     "Tres mentes, un objetivo: diseñar y construir webs rápidas, accesibles y con personalidad. Sin plantillas de serie y sin ruido.",
-  email: "hola@fail.dev",
-  location: "Madrid · Trabajo en remoto",
+  email: cvs.members[0].email,
+  location: "Madrid, España",
   availability: "Disponibles para nuevos proyectos",
   responseTime: "24–48 h laborables",
   github: "https://github.com/H4ll3yDev",
   githubUser: "H4ll3yDev",
   images: {
     logoMain: {
-      src: "/F.A.I.L/optimized/logo-main.jpg",
-      alt: "Logotipo principal de F.A.I.L",
-      width: 1200,
-      height: 600
-    },
-    logoAlt: {
-      src: "/F.A.I.L/optimized/logo-alt.jpg",
-      alt: "Variante del logotipo de F.A.I.L",
-      width: 1000,
-      height: 500
-    },
-    logoFail: {
-      src: "/F.A.I.L/optimized/logo-fail.jpg",
-      alt: "Logotipo alternativo de F.A.I.L",
-      width: 1000,
-      height: 500
+      src: "/img/logo-main.png",
+      alt: "Logotipo principal de F.A.I.L"
     },
     logoNeon: {
-      src: "/F.A.I.L/optimized/logo-neon.png",
-      alt: "Logotipo neón de F.A.I.L",
-      width: 508,
-      height: 449
+      src: "/img/logo-neon.png",
+      alt: "Logotipo neón de F.A.I.L"
     },
-    robotNeon: {
-      src: "/F.A.I.L/optimized/robot-neon.png",
-      alt: "Robot de F.A.I.L en versión neón",
-      width: 612,
-      height: 615
-    },
-    chibi: {
-      src: "/F.A.I.L/optimized/mascot-chibi.png",
-      alt: "Pegatina chibi del robot F.A.I.L",
-      width: 479,
-      height: 640
+    robot: {
+      src: "/img/robot.png",
+      alt: "Pegatina chibi del robot F.A.I.L"
     },
     pilot: {
-      src: "/F.A.I.L/optimized/mascot-pilot.png",
-      alt: "Robot F.A.I.L pilotando un avión azul",
-      width: 775,
-      height: 636
-    },
-    characterSheet: {
-      src: "/F.A.I.L/optimized/character-sheet.jpg",
-      alt: "Ficha de personaje del robot F.A.I.L",
-      width: 1000,
-      height: 500
-    },
-    poseSheet: {
-      src: "/F.A.I.L/optimized/pose-sheet.jpg",
-      alt: "Hoja de poses del robot F.A.I.L",
-      width: 1000,
-      height: 667
+      src: "/img/robot-pilot.png",
+      alt: "Robot F.A.I.L pilotando un avión azul"
     }
   },
   nav: [
     { id: "home", label: "Inicio", href: "/" },
-    { id: "team", label: "Integrantes", href: "/integrantes" },
-    { id: "projects", label: "Proyectos", href: "/proyectos" },
-    { id: "contact", label: "Contacto", href: "/contacto" }
+    { id: "team", label: "Integrantes", href: "/#integrantes" },
+    { id: "about", label: "Nosotros", href: "/about" }
   ],
   social: [
     { label: "GitHub", href: "https://github.com/H4ll3yDev" },
-    { label: "Email", href: "mailto:hola@fail.dev" }
+    { label: "Email", href: `mailto:${cvs.members[0].email}` }
   ],
   stats: [
     { value: "03", label: "Integrantes" },
-    { value: "06", label: "Proyectos publicados" },
-    { value: "03", label: "Disciplinas" },
+    { value: "03", label: "Perfiles" },
+    { value: "02", label: "Layouts" },
     { value: "01", label: "Objetivo común" }
   ],
   services: [
