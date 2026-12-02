@@ -8,17 +8,11 @@ const app = express();
 const isProduction = process.env.NODE_ENV === "production";
 const PORT = Number(process.env.PORT) || 3000;
 
-// La caché de vistas es propia de producción. En desarrollo queremos ver los
-// cambios de los .handlebars al recargar (igual que explica el PDF).
 if (isProduction) {
   app.enable("view cache");
 }
 
 app.disable("x-powered-by");
-
-/* --------------------------------------------------------------------------
- * Configuración de Handlebars
- * -------------------------------------------------------------------------- */
 
 app.engine(
   "handlebars",
@@ -37,10 +31,6 @@ app.engine(
 app.set("view engine", "handlebars");
 app.set("views", path.join(__dirname, "views"));
 
-/* --------------------------------------------------------------------------
- * Middlewares generales
- * -------------------------------------------------------------------------- */
-
 app.use(
   express.static(path.join(__dirname, "public"), {
     maxAge: isProduction ? "7d" : 0
@@ -49,20 +39,14 @@ app.use(
 
 app.use(express.urlencoded({ extended: true, limit: "20kb" }));
 
-// Datos disponibles en todas las vistas y layouts.
 app.use((req, res, next) => {
   res.locals.site = site;
   res.locals.year = new Date().getFullYear();
   next();
 });
 
-/* --------------------------------------------------------------------------
- * Rutas
- * -------------------------------------------------------------------------- */
-
 app.use("/", routes);
 
-// 404
 app.use((req, res) => {
   res.status(404).render("404", {
     pageTitle: "Página no encontrada",
@@ -71,7 +55,6 @@ app.use((req, res) => {
   });
 });
 
-// 500 (Express 5 captura también los errores de rutas async)
 app.use((error, req, res, next) => {
   console.error(error);
 
