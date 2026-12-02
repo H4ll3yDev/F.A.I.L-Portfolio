@@ -306,6 +306,7 @@ figure {
 img,
 svg {
   vertical-align: middle;
+  height: 90px;
 }
 
 table {
@@ -10871,5 +10872,230 @@ textarea.form-control-lg {
 }
 
 .bg-secondary {
-  background-color: #6f42c1 !important;
+  background-color: #e21e80 !important;
+}
+
+/* Nav negro con línea de identidad azul → morado → magenta */
+.navbar.bg-dark {
+  background-color: #000 !important;
+  background-image: linear-gradient(90deg, #1e30f3 0%, #6f42c1 50%, #e21e80 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 3px;
+  background-position: bottom;
+}
+
+.navbar.bg-dark .navbar-brand {
+  background: linear-gradient(135deg, #1e30f3 0%, #e21e80 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar .nav-link.active {
+  box-shadow: inset 0 -2px 0 #e21e80;
+}
+
+/* Morado para enlaces secundarios y botones outline */
+.card-footer a.small {
+  color: #6f42c1;
+  font-weight: 600;
+}
+
+.card-footer a.small:hover {
+  color: #e21e80;
+}
+
+.btn-outline-dark:hover {
+  background-color: #6f42c1;
+  border-color: #6f42c1;
+  color: #fff;
+}
+
+/* --------------------------------------------------------------------------
+ * Fondo azul → morado → magenta y tarjetas oscuras
+ * -------------------------------------------------------------------------- */
+
+html {
+  background-color: #080b22;
+}
+
+body {
+  min-height: 100vh;
+  color: #f4f2ff;
+  background-color: #080b22;
+  background-image:
+    radial-gradient(circle at 10% 4%, rgba(30, 48, 243, 0.6), transparent 42%),
+    radial-gradient(circle at 90% 12%, rgba(226, 30, 128, 0.45), transparent 45%),
+    radial-gradient(circle at 50% 100%, rgba(111, 66, 193, 0.6), transparent 58%),
+    linear-gradient(135deg, #070a20 0%, #17124a 45%, #3a0f3f 100%);
+  background-attachment: fixed;
+}
+
+body .text-muted {
+  color: rgba(236, 232, 255, 0.72) !important;
+}
+
+body .text-primary {
+  color: #9db2ff !important;
+}
+
+body .text-secondary {
+  color: #ff9ed8 !important;
+}
+
+body a:not(.btn):not(.nav-link) {
+  color: #b9c6ff;
+}
+
+body a:not(.btn):not(.nav-link):hover {
+  color: #ff9ed8;
+}
+
+/* Botones con contorno claro */
+body .btn-outline-dark {
+  --bs-btn-color: #f4f2ff;
+  --bs-btn-border-color: rgba(255, 255, 255, 0.55);
+  --bs-btn-hover-color: #0a0d24;
+  --bs-btn-hover-bg: #f4f2ff;
+  --bs-btn-hover-border-color: #f4f2ff;
+  --bs-btn-focus-shadow-rgb: 255, 255, 255;
+  --bs-btn-active-color: #0a0d24;
+  --bs-btn-active-bg: #f4f2ff;
+  --bs-btn-active-border-color: #f4f2ff;
+  --bs-btn-disabled-color: rgba(255, 255, 255, 0.5);
+  --bs-btn-disabled-border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* La tarjeta destacada del home mantiene el degradado completo */
+body .card.bg-secondary {
+  background-color: #e21e80 !important;
+  background-image: linear-gradient(135deg, #1e30f3 0%, #6f42c1 50%, #e21e80 100%) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+}
+
+/* Tarjetas en cristal oscuro */
+body .card {
+  --bs-card-bg: rgba(11, 14, 38, 0.55);
+  --bs-card-color: #f4f2ff;
+  --bs-card-border-color: rgba(255, 255, 255, 0.14);
+  --bs-card-cap-bg: rgba(255, 255, 255, 0.04);
+  background-color: var(--bs-card-bg) !important;
+  color: var(--bs-card-color) !important;
+  border: 1px solid var(--bs-card-border-color) !important;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+body .card .text-muted {
+  color: rgba(236, 232, 255, 0.68) !important;
+}
+
+body .card .badge.text-bg-light {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: #f4f2ff !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+body .card-footer {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border-top-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+body .card-footer a.small {
+  color: #ff9ed8;
+}
+
+body .card-footer a.small:hover {
+  color: #f4f2ff;
+}
+
+/* El logo del home venía sobre fondo blanco: se integra con un panel degradado */
+.container > .row.gx-4.gx-lg-5.align-items-center.my-5 > .col-lg-7 {
+  background: linear-gradient(135deg, #dfe6ff 0%, #efe0ff 45%, #ffe1f0 100%);
+  border-radius: 1.5rem;
+  box-shadow: 0 1.5rem 3rem rgba(3, 5, 18, 0.45);
+  overflow: hidden;
+}
+
+.container > .row.gx-4.gx-lg-5.align-items-center.my-5 > .col-lg-7 > img.img-fluid {
+  mix-blend-mode: multiply;
+}
+
+/* Foto de los integrantes dentro del círculo de la portada */
+#integrantes .rounded-circle {
+  overflow: hidden;
+  flex: 0 0 56px;
+  min-width: 56px;
+}
+
+#integrantes .rounded-circle .member-avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+/* Proyectos de GitHub: tarjetas negras translúcidas en 2 columnas */
+#proyectos-github {
+  background-color: rgba(0, 0, 0, 0.25) !important;
+  background-image: none !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+#proyectos-github a.link-light:hover,
+#proyectos-github a.link-light:focus-visible {
+  color: #ff9ed8 !important;
+}
+
+#proyectos-github .badge {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+#proyectos-github hr {
+  border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+#proyectos-github .project-card {
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 0.9rem;
+  background-color: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#proyectos-github .project-card:hover {
+  transform: translateY(-3px);
+  background-color: rgba(0, 0, 0, 0.62);
+  border-color: rgba(255, 158, 216, 0.45);
+}
+
+#proyectos-github .project-card__title {
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+
+#proyectos-github .project-card__owner {
+  display: inline-block;
+  font-size: 0.78rem;
+  color: rgba(236, 232, 255, 0.6);
+  text-decoration: none;
+}
+
+#proyectos-github .project-card__owner:hover {
+  color: #ff9ed8;
+}
+
+@media (max-width: 575.98px) {
+  #proyectos-github .project-card {
+    padding: 0.7rem 0.75rem;
+    font-size: 0.92rem;
+  }
+
+  #proyectos-github .project-card__owner {
+    font-size: 0.72rem;
+  }
 }

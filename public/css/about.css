@@ -306,6 +306,8 @@ figure {
 img,
 svg {
   vertical-align: middle;
+  height:90px;
+  
 }
 
 table {
@@ -11713,7 +11715,7 @@ html {
     width: 35vw;
   }
   .profile .profile-img {
-    height: 40vw;
+    max-height: 300px;
   }
   .profile .dots-1 {
     width: 1.5vw;
@@ -11730,5 +11732,354 @@ html {
   .profile .dots-4 {
     width: 1.5vw;
     left: -2vw;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * Identidad F.A.I.L: negro, azul, magenta y morado
+ * -------------------------------------------------------------------------- */
+
+:root {
+  --bs-secondary: #6f42c1;
+  --bs-secondary-rgb: 111, 66, 193;
+}
+
+/* Nav negro con línea de identidad azul → morado → magenta */
+.navbar.navbar-light.bg-white {
+  --bs-navbar-color: rgba(255, 255, 255, 0.7);
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-brand-color: #e21e80;
+  --bs-navbar-brand-hover-color: #e21e80;
+  --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.25);
+  background-color: #000 !important;
+  background-image: linear-gradient(90deg, #1e30f3 0%, #6f42c1 50%, #e21e80 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 3px;
+  background-position: bottom;
+}
+
+.navbar.navbar-light.bg-white .navbar-brand span {
+  color: #e21e80 !important;
+}
+
+.navbar.navbar-light.bg-white .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbar .nav-link.active {
+  box-shadow: inset 0 -2px 0 #e21e80;
+}
+
+/* Tarjetas de integrantes en "Nosotros": más grandes y responsive */
+section.bg-white .row.gx-5.justify-content-center > .col-md-4 .card-body {
+  padding: 2.5rem 2rem !important;
+}
+
+section.bg-white .row.gx-5.justify-content-center > .col-md-4 .feature {
+  width: 4rem;
+  height: 4rem;
+  font-size: 1.75rem;
+}
+
+section.bg-white .row.gx-5.justify-content-center > .col-md-4 .card h3 {
+  font-size: 1.4rem;
+}
+
+section.bg-white .row.gx-5.justify-content-center > .col-md-4 .card .small {
+  font-size: 0.95rem;
+}
+
+section.bg-white .row.gx-5.justify-content-center > .col-md-4 .btn {
+  padding: 0.55rem 1.1rem;
+  border-radius: 20px;
+}
+
+@media (min-width: 768px) {
+  section.bg-white .row.gx-5.justify-content-center > .col-md-4 {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1200px) {
+  section.bg-white .row.gx-5.justify-content-center > .col-md-4 {
+    width: 33.33333333%;
+  }
+}
+
+/* Currículums: experiencia y formación en dos columnas */
+@media (min-width: 992px) {
+  main > section[id] .col-lg-11 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+    align-items: start;
+  }
+
+  main > section[id] .col-lg-11 > div,
+  main > section[id] .col-lg-11 > p.lead {
+    grid-column: 1 / -1;
+  }
+
+  main > section[id] .col-lg-11 > section {
+    min-width: 0;
+  }
+
+  main > section[id] .col-lg-11 > section:last-child {
+    grid-column: 1 / -1;
+  }
+
+  /* Las tarjetas internas se apilan para que quepan en cada columna */
+  main > section[id] .col-lg-11 > section:not(:last-child) .card .row > [class*="col-lg-"] {
+    width: 100%;
+  }
+
+  main > section[id] .col-lg-11 > section:not(:last-child) .card .row > .col-lg-4 {
+    margin-bottom: 1rem !important;
+    text-align: left !important;
+  }
+}
+
+.nosotros {
+  justify-content: center;
+  align-items: center;
+  text-align: justify;
+  margin-top: 160px;
+  margin-bottom: 100px;
+}
+
+/* --------------------------------------------------------------------------
+ * Fondo azul → morado → magenta y tarjetas de "Nosotros" más amplias
+ * -------------------------------------------------------------------------- */
+
+html {
+  background-color: #080b22;
+}
+
+body.bg-light {
+  min-height: 100vh;
+  color: #f4f2ff;
+  background-color: #080b22 !important;
+  background-image:
+    radial-gradient(circle at 10% 4%, rgba(30, 48, 243, 0.6), transparent 42%),
+    radial-gradient(circle at 90% 12%, rgba(226, 30, 128, 0.45), transparent 45%),
+    radial-gradient(circle at 50% 100%, rgba(111, 66, 193, 0.6), transparent 58%),
+    linear-gradient(135deg, #070a20 0%, #17124a 45%, #3a0f3f 100%);
+  background-attachment: fixed;
+}
+
+/* Las secciones dejan ver el degradado en lugar del blanco */
+body.bg-light > main > header,
+body.bg-light > main > section.bg-white,
+body.bg-light > main > section.bg-light {
+  background-color: transparent !important;
+}
+
+/* Texto general sobre el fondo oscuro */
+body.bg-light .text-muted {
+  color: rgba(236, 232, 255, 0.72) !important;
+}
+
+body.bg-light .text-primary {
+  color: #9db2ff !important;
+}
+
+body.bg-light .text-secondary {
+  color: #ff9ed8 !important;
+}
+
+/* Degradado más luminoso para los títulos sobre fondo oscuro */
+body.bg-light .text-gradient {
+  background: linear-gradient(315deg, #93a8ff 0%, #d6a3ff 45%, #ff9ed8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body.bg-light a:not(.btn):not(.nav-link) {
+  color: #b9c6ff;
+}
+
+body.bg-light a:not(.btn):not(.nav-link):hover {
+  color: #ff9ed8;
+}
+
+/* La marca del nav conserva su magenta */
+body.bg-light .navbar .navbar-brand span {
+  color: #e21e80 !important;
+}
+
+/* Botones con contorno claro */
+body.bg-light .btn-outline-dark {
+  --bs-btn-color: #f4f2ff;
+  --bs-btn-border-color: rgba(255, 255, 255, 0.55);
+  --bs-btn-hover-color: #0a0d24;
+  --bs-btn-hover-bg: #f4f2ff;
+  --bs-btn-hover-border-color: #f4f2ff;
+  --bs-btn-focus-shadow-rgb: 255, 255, 255;
+  --bs-btn-active-color: #0a0d24;
+  --bs-btn-active-bg: #f4f2ff;
+  --bs-btn-active-border-color: #f4f2ff;
+  --bs-btn-disabled-color: rgba(255, 255, 255, 0.5);
+  --bs-btn-disabled-border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Tarjetas en cristal oscuro para que el color de fondo se vea detrás */
+body.bg-light .card {
+  --bs-card-bg: rgba(11, 14, 38, 0.55);
+  --bs-card-color: #f4f2ff;
+  --bs-card-border-color: rgba(255, 255, 255, 0.14);
+  --bs-card-cap-bg: rgba(255, 255, 255, 0.04);
+  background-color: var(--bs-card-bg) !important;
+  color: var(--bs-card-color) !important;
+  border: 1px solid var(--bs-card-border-color) !important;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+body.bg-light .card .bg-light {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #f4f2ff;
+}
+
+body.bg-light .card .text-muted {
+  color: rgba(236, 232, 255, 0.68) !important;
+}
+
+/* Footer oscuro */
+body.bg-light footer.bg-white {
+  background-color: rgba(4, 6, 20, 0.55) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+body.bg-light footer .small {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+body.bg-light footer a.small:hover {
+  color: #ff9ed8;
+}
+
+/* Tarjetas de integrantes: mucho más grandes y con presencia */
+section.bg-white > .row.gx-5.justify-content-center {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  width: 100% !important;
+  max-width: 1000px;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+section.bg-white > .row.gx-5.justify-content-center > .col-md-4 {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .card {
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 1.5rem 3.5rem rgba(3, 5, 18, 0.55) !important;
+}
+
+section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 2rem 4.5rem rgba(226, 30, 128, 0.28) !important;
+}
+
+@media (max-width: 575.98px) {
+  section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .card-body {
+    padding: 2rem 1.5rem !important;
+  }
+}
+
+@media (min-width: 576px) {
+  section.bg-white > .row.gx-5.justify-content-center {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .card-body {
+    padding: 1.5rem 1rem !important;
+  }
+
+  section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .feature {
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 1.35rem;
+  }
+}
+
+@media (min-width: 992px) {
+  section.bg-white > .row.gx-5.justify-content-center {
+    max-width: 960px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    gap: 1.75rem;
+  }
+
+  section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .card-body {
+    padding: 2.25rem 1.75rem !important;
+  }
+
+  section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .feature {
+    width: 4rem;
+    height: 4rem;
+    font-size: 1.6rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  section.bg-white > .row.gx-5.justify-content-center {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  section.bg-white > .row.gx-5.justify-content-center {
+    max-width: 1320px;
+  }
+}
+
+/* Centrar el bloque "Nosotros" y sus iconos en la zona oscura */
+section.bg-white .nosotros {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+section.bg-white .nosotros .d-flex {
+  justify-content: center;
+}
+
+/* Fotos de los integrantes dentro del feature de "Nosotros" */
+section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .feature {
+  overflow: hidden;
+  width: 150px;
+  height: 150px;
+}
+
+section.bg-white > .row.gx-5.justify-content-center > .col-md-4 .feature .member-avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+@media (min-width: 992px) {
+  main > section[id] .col-lg-11 {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin-left: auto;
+    margin-right: auto;
   }
 }

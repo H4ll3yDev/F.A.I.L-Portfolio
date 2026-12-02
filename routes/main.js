@@ -3,7 +3,7 @@ const site = require("../data/portfolio");
 
 const router = express.Router();
 
-router.get("/", (req, res) => {
+router.get("/", (_, res) => {
   res.render("home", {
     pageTitle: "Inicio",
     pageDescription: site.description,

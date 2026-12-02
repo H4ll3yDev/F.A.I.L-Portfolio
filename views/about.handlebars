@@ -19,7 +19,7 @@
                 <!-- Header image-->
                 <div class="d-flex justify-content-center mt-5 mt-xxl-0">
                     <div class="profile bg-gradient-primary-to-secondary" style="height: 30rem; width: 30rem; max-height: 75vw; max-width: 75vw; border-radius: 2rem;">
-                        <img class="profile-img" src="/img/robot.png" alt="Mascota robot de F.A.I.L" style="height: auto; max-height: 92%;" />
+                        <img class="profile-img" src="/img/robot-chibi.png" alt="Mascota robot de F.A.I.L" style="height: auto; max-height: 92%;" />
                     </div>
                 </div>
             </div>
@@ -32,7 +32,7 @@
     <div class="container px-5">
         <div class="row gx-5 justify-content-center">
             <div class="col-xxl-8">
-                <div class="text-center my-5">
+                <div class="nosotros">
                     <h2 class="display-5 fw-bolder"><span class="text-gradient d-inline">Nosotros</span></h2>
                     <p class="lead fw-light mb-4">Jarod, Gonzalo y Marcos. Tres perfiles distintos, un mismo equipo.</p>
                     <p class="text-muted">F.A.I.L nace como un portfolio conjunto para practicar desarrollo web con Node.js, Express y Handlebars. Cada integrante aporta su currículum real: desarrollo full-stack, sistemas y redes, y frontend. La idea es sencilla: aprender haciendo y enseñar lo que hacemos.</p>
@@ -40,6 +40,7 @@
                         <a class="text-gradient" href="https://github.com/H4ll3yDev" target="_blank" rel="noopener" aria-label="GitHub de F.A.I.L"><i class="bi bi-github"></i></a>
                         <a class="text-gradient" href="mailto:{{site.email}}" aria-label="Correo de F.A.I.L"><i class="bi bi-envelope"></i></a>
                         <a class="text-gradient" href="/" aria-label="Página de inicio"><i class="bi bi-house"></i></a>
+                    </div>
                     </div>
                 </div>
             </div>
@@ -49,7 +50,7 @@
             <div class="col-md-4 mb-4">
                 <div class="card shadow border-0 rounded-4 h-100">
                     <div class="card-body p-4 text-center">
-                        <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 mx-auto mb-3 fw-bolder">{{initials}}</div>
+                        <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 mx-auto mb-3 fw-bolder"><img class="member-avatar" src="{{avatar}}" alt="Foto de {{name}}" /></div>
                         <h3 class="h5 fw-bolder mb-1">{{name}}</h3>
                         <p class="small text-muted mb-2">{{role}}</p>
                         <p class="small text-muted">{{bio}}</p>

@@ -8,6 +8,7 @@
       "fullName": "Harley Jarod Mena Tutivén",
       "role": "Desarrollo full-stack",
       "initials": "JM",
+      "avatar": "/Usuarios/Jarod.jpeg",
       "tone": "violet",
       "bio": "Estudiante de DAW y DAM con base en desarrollo web, bases de datos y sistemas. Le gusta entender cómo funciona todo, desde la interfaz hasta el servidor.",
       "location": "Madrid, España",
@@ -15,7 +16,7 @@
       "email": "jarod.menatutiven@gmail.com",
       "phone": "+34 651 38 78 03",
       "phoneHref": "+34651387803",
-      "cvPdf": "/cvs/jarod-mena.pdf",
+      "cvPdf": "/Usuarios/Curriculum_corregido.pdf",
       "links": [
         {
           "label": "GitHub",
@@ -145,6 +146,7 @@
       "fullName": "Gonzalo Corredor Velasco",
       "role": "Desarrollo web & sistemas",
       "initials": "GC",
+      "avatar": "/Usuarios/gonzalo.png",
       "tone": "blue",
       "bio": "Estudiante de DAW con formación en Sistemas Microinformáticos y Redes. Disfruta montando equipos, resolviendo incidencias y construyendo interfaces y APIs.",
       "location": "Madrid, España",
@@ -152,7 +154,7 @@
       "email": "gonzalocorredorvelasco@gmail.com",
       "phone": "+34 611 41 84 10",
       "phoneHref": "+34611418410",
-      "cvPdf": "/cvs/gonzalo-corredor.pdf",
+      "cvPdf": "/Usuarios/gon%20cv.pdf",
       "links": [
         {
           "label": "LinkedIn",
@@ -234,6 +236,7 @@
       "fullName": "Marcos Torregrosa Martínez",
       "role": "Desarrollo frontend",
       "initials": "MT",
+      "avatar": "/Usuarios/Marcos.jpeg",
       "tone": "magenta",
       "bio": "Estudiante de DAW interesado en el frontend. Aporta trabajo en equipo, comunicación y organización para convertir ideas en interfaces claras.",
       "location": "Madrid, España",
@@ -241,7 +244,7 @@
       "email": "marcos@agost.com",
       "phone": "+34 611 179 541",
       "phoneHref": "+34611179541",
-      "cvPdf": "/cvs/marcos-torregrosa.pdf",
+      "cvPdf": "/Usuarios/marcos%20cv.pdf",
       "links": [
         {
           "label": "Email",

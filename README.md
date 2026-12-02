@@ -9,34 +9,6 @@ El sitio usa dos plantillas de Start Bootstrap:
 
 Los datos de los tres integrantes salen de los currículums reales guardados en `data/cvs.json`.
 
-## Estructura
-
-```
-.
-├── index.js              # Servidor Express y configuración de Handlebars
-├── routes/
-│   └── main.js           # Rutas /, /about y /api/integrantes
-├── data/
-│   ├── cvs.json          # CV de Jarod, Gonzalo y Marcos
-│   └── portfolio.js      # Datos generales del sitio + site.members
-├── views/
-│   ├── layouts/
-│   │   ├── main.handlebars    # Layout de la portada (Main.zip)
-│   │   └── about.handlebars   # Layout de Nosotros (about.zip)
-│   ├── home.handlebars
-│   ├── about.handlebars
-│   ├── 404.handlebars
-│   └── 500.handlebars
-└── public/
-    ├── css/main.css      # CSS de Small Business + paleta F.A.I.L
-    ├── css/about.css     # CSS de Personal
-    ├── js/main.js
-    ├── js/about.js
-    ├── img/              # Arte de F.A.I.L con nombres ASCII
-    ├── assets/favicon.ico
-    └── cvs/              # PDF de los tres currículums
-```
-
 ## Cómo funciona
 
 1. `index.js` configura `express-handlebars`, sirve `public/` como estáticos y deja `site` disponible en todas las vistas.

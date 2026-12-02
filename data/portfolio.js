@@ -1,14 +1,4 @@
-/*
- * Datos centrales del sitio.
- *
- * Todo lo que se muestra en las vistas sale de este fichero (o de la API de
- * GitHub, en la página de proyectos). Cambia nombres, bios, enlaces y
- * proyectos por los datos reales del equipo.
- *
- * Los integrantes se cargan desde data/cvs.json, que guarda sus currículums
- * completos. Cambia nombres, bios, enlaces y proyectos por los datos reales del
- * equipo.
- */
+
 const cvs = require("./cvs.json");
 
 const site = {
@@ -190,6 +180,81 @@ const site = {
       theme: "ice",
       glyph: "⌘",
       status: "Archivo"
+    }
+  ],
+
+  // Repositorios públicos de los integrantes (instantánea de GitHub).
+  githubProjects: [
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "F.A.I.L-Portfolio",
+      url: "https://github.com/H4ll3yDev/F.A.I.L-Portfolio",
+      language: "CSS",
+      description: "Un portfolio grupal de los miembros de F.A.I.L"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "nebriTravel",
+      url: "https://github.com/H4ll3yDev/nebriTravel",
+      language: "CSS"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "BlackJack",
+      url: "https://github.com/H4ll3yDev/BlackJack",
+      language: "Java"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "RPG-Xmen",
+      url: "https://github.com/H4ll3yDev/RPG-Xmen",
+      language: "Java"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "Tomorrowland",
+      url: "https://github.com/H4ll3yDev/Tomorrowland",
+      language: "HTML"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "HTML-1-EV",
+      url: "https://github.com/H4ll3yDev/HTML-1-EV",
+      language: "HTML"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "HTML-2-EV",
+      url: "https://github.com/H4ll3yDev/HTML-2-EV",
+      language: "HTML"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "HTML-3-EV",
+      url: "https://github.com/H4ll3yDev/HTML-3-EV",
+      language: "HTML"
+    },
+    {
+      owner: "Jarod Mena",
+      ownerUrl: "https://github.com/H4ll3yDev",
+      name: "Proyectos-HTML",
+      url: "https://github.com/H4ll3yDev/Proyectos-HTML",
+      language: "HTML"
+    },
+    {
+      owner: "Marcos Torregrosa",
+      ownerUrl: "https://github.com/Marcostorregrosa",
+      name: "La-Vaguada",
+      url: "https://github.com/Marcostorregrosa/La-Vaguada",
+      language: "HTML"
     }
   ]
 };

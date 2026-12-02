@@ -17,9 +17,25 @@
     </div>
 
     <!-- Call to Action-->
-    <div class="card text-white bg-secondary my-5 py-4 text-center">
+    <div class="card text-white bg-secondary my-5 py-4 text-center" id="proyectos-github">
         <div class="card-body">
             <p class="text-white m-0">Tres integrantes, tres perfiles y un mismo objetivo: aprender construyendo webs sencillas, rápidas y cuidadas.</p>
+            <hr class="border-white opacity-25 my-4" />
+            <h2 class="h4 text-uppercase fw-bolder mb-4">Proyectos en GitHub</h2>
+            <div class="row g-3 text-start">
+                {{#each site.githubProjects}}
+                <div class="col-6">
+                    <div class="project-card">
+                        <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                            <a class="link-light text-decoration-none fw-bold project-card__title" href="{{url}}" target="_blank" rel="noopener">{{name}} <span aria-hidden="true">&nearr;</span></a>
+                            {{#if language}}<span class="badge text-bg-dark rounded-pill">{{language}}</span>{{/if}}
+                        </div>
+                        {{#if description}}<p class="small text-white-50 mb-1">{{description}}</p>{{/if}}
+                        <a class="project-card__owner" href="{{ownerUrl}}" target="_blank" rel="noopener">por {{owner}}</a>
+                    </div>
+                </div>
+                {{/each}}
+            </div>
         </div>
     </div>
 
@@ -30,7 +46,7 @@
             <div class="card h-100">
                 <div class="card-body">
                     <div class="d-flex align-items-center gap-3 mb-3">
-                        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bolder" style="width: 56px; height: 56px;">{{initials}}</div>
+                        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bolder" style="width: 56px; height: 56px;"><img class="member-avatar" src="{{avatar}}" alt="Foto de {{name}}" /></div>
                         <div>
                             <h2 class="card-title h4 mb-0">{{name}}</h2>
                             <p class="text-muted small mb-0">{{role}}</p>
