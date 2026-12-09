@@ -7495,7 +7495,9 @@ textarea.form-control-lg {
 
 .m-0 {
   margin: 0 !important;
+  margin-bottom: 20px;
 }
+
 
 .m-1 {
   margin: 0.25rem !important;
@@ -8082,6 +8084,7 @@ textarea.form-control-lg {
 .text-white {
   --bs-text-opacity: 1;
   color: rgba(var(--bs-white-rgb), var(--bs-text-opacity)) !important;
+  margin-bottom:20px;
 }
 
 .text-body {

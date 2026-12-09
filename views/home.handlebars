@@ -2,16 +2,16 @@
     <!-- Heading Row-->
     <div class="row gx-4 gx-lg-5 align-items-center my-5">
         <div class="col-lg-7">
-            <img class="img-fluid rounded mb-4 mb-lg-0" src="/img/logo-alt.jpg" alt="Robot de F.A.I.L pilotando un avión azul" />
+            <img class="img-fluid rounded mb-4 mb-lg-0" src="/img/logo-alt.jpg" alt="Robot de F.A.I.L" />
         </div>
         <div class="col-lg-5">
             <p class="text-uppercase small fw-bold text-primary mb-2">Colectivo de desarrollo web</p>
             <h1 class="display-4 fw-bolder">F.A.I.L</h1>
             <p class="lead">{{site.tagline}}</p>
-            <p>{{site.description}}</p>
-            <div class="d-flex flex-wrap gap-2">
-                <a class="btn btn-primary" href="/about">Conócenos</a>
-                <a class="btn btn-outline-dark" href="/about#curriculums">Ver currículums</a>
+            <h6 class="text-white m-0"> Tres mentes, un objetivo: diseñar y construir webs rápidas, accesibles y con personalidad. Sin plantillas de serie y sin ruido.</h6>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+                <a class="btn btn-primary" href="/#integrantes">Conócenos</a>
+                <a class="btn btn-outline-dark" href="#proyectos">Proyectos</a>
             </div>
         </div>
     </div>
@@ -19,9 +19,8 @@
     <!-- Call to Action-->
     <div class="card text-white bg-secondary my-5 py-4 text-center" id="proyectos-github">
         <div class="card-body">
-            <p class="text-white m-0">Tres integrantes, tres perfiles y un mismo objetivo: aprender construyendo webs sencillas, rápidas y cuidadas.</p>
-            <hr class="border-white opacity-25 my-4" />
-            <h2 class="h4 text-uppercase fw-bolder mb-4">Proyectos en GitHub</h2>
+           
+            <h2 class="h4 text-uppercase fw-bolder mb-4" id="proyectos">Proyectos en GitHub</h2>
             <div class="row g-3 text-start">
                 {{#each site.githubProjects}}
                 <div class="col-6">
@@ -52,16 +51,15 @@
                             <p class="text-muted small mb-0">{{role}}</p>
                         </div>
                     </div>
-                    <p class="card-text">{{bio}}</p>
+                    <p class="card-text"></p>
                     <div class="d-flex flex-wrap gap-1">
                         {{#each skills}}
                         <span class="badge text-bg-light border">{{this}}</span>
                         {{/each}}
                     </div>
                 </div>
-                <div class="card-footer d-flex justify-content-between align-items-center">
-                    <a class="btn btn-primary btn-sm" href="/about#{{slug}}">Ver perfil</a>
-                    <a class="small" href="{{cvPdf}}" target="_blank" rel="noopener">CV (PDF)</a>
+                <div class="card-footer d-flex justify-content-center align-items-center">
+                    <a class="btn btn-primary btn-sm" href="/about/#nosotros">Ver perfil</a>
                 </div>
             </div>
         </div>

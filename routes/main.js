@@ -12,12 +12,12 @@ router.get("/", (_, res) => {
 });
 
 router.get("/about", (req, res) => {
-  res.render("about", {
+  res.render("nosotros", {
     pageTitle: "Nosotros",
     pageDescription:
       "Conoce a los tres integrantes de F.A.I.L y consulta sus currículums.",
     active: "about",
-    layout: "about"
+    layout: "partes"
   });
 });
 
