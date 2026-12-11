@@ -3,28 +3,27 @@ const site = require("../data/portfolio");
 
 const router = express.Router();
 
-router.get("/", (_, res) => {
+router.get("/", (_req, res) => {
   res.render("home", {
+    layout: "main",
     pageTitle: "Inicio",
     pageDescription: site.description,
     active: "home"
   });
 });
 
-router.get("/about", (req, res) => {
+router.get("/about", (_req, res) => {
   res.render("nosotros", {
+    layout: "partes",
     pageTitle: "Nosotros",
-    pageDescription:
-      "Conoce a los tres integrantes de F.A.I.L y consulta sus currículums.",
-    active: "about",
-    layout: "partes"
+    pageDescription: `Conoce al equipo de ${site.name}: perfiles, experiencia y curriculums.`,
+    active: "about"
   });
 });
 
-// Datos de los CV en JSON, por si se quieren consultar aparte.
-router.get("/api/integrantes", (req, res) => {
+router.get("/api/integrantes", (_req, res) => {
   res.json({
-    count: site.members.length,
+    name: site.name,
     members: site.members
   });
 });

@@ -5,8 +5,18 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "node --watch index.js",
+    "dev": "nodemon index.js",
     "test": "node --check index.js && node --check routes/main.js && node --check data/portfolio.js"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "index.js",
+      "routes",
+      "data",
+      "views"
+    ],
+    "ext": "js,json,handlebars",
+    "exec": "node index.js"
   },
   "keywords": [],
   "author": "Harley",
@@ -25,5 +35,8 @@
   "dependencies": {
     "express": "^5.3.0",
     "express-handlebars": "^9.0.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
