@@ -39,7 +39,7 @@ app.use(
 
 app.use(express.urlencoded({ extended: true, limit: "20kb" }));
 
-app.use((req, res, next) => {
+app.use((_, res, next) => {
   res.locals.site = site;
   res.locals.year = new Date().getFullYear();
   next();
@@ -47,7 +47,7 @@ app.use((req, res, next) => {
 
 app.use("/", routes);
 
-app.use((req, res) => {
+app.use((_, res) => {
   res.status(404).render("404", {
     pageTitle: "Página no encontrada",
     pageDescription: "La página que buscas no existe o se ha movido.",

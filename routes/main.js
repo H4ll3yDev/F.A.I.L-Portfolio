@@ -3,7 +3,7 @@ const site = require("../data/portfolio");
 
 const router = express.Router();
 
-router.get("/", (_req, res) => {
+router.get("/", (_, res) => {
   res.render("home", {
     layout: "main",
     pageTitle: "Inicio",
@@ -12,7 +12,7 @@ router.get("/", (_req, res) => {
   });
 });
 
-router.get("/about", (_req, res) => {
+router.get("/about", (_, res) => {
   res.render("nosotros", {
     layout: "partes",
     pageTitle: "Nosotros",
@@ -21,7 +21,7 @@ router.get("/about", (_req, res) => {
   });
 });
 
-router.get("/api/integrantes", (_req, res) => {
+router.get("/api/integrantes", (_, res) => {
   res.json({
     name: site.name,
     members: site.members
